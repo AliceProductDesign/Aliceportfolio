@@ -130,6 +130,14 @@ h1 .highlight{color:var(--amber);}
 .about-stats-row{ display:flex; align-items:center; gap:25.6px; margin-top:4.8px; flex-wrap:wrap; }
 .about-stats-row .btn{flex-shrink:0;}
 
+.about-stack{display:flex; flex-direction:column; align-items:center; gap:28px; width:100%; max-width:920px; max-height:100%; overflow-y:auto;}
+.testimonials-strip{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; width:100%;}
+.testimonial{background:#fff; border-radius:18px; padding:24px 22px; box-shadow:0 16px 32px -20px #33454A33; margin:0;}
+.testimonial blockquote{margin:0;}
+.testimonial p{font-style:italic; font-size:14.5px; line-height:1.6; color:var(--ink); margin-bottom:0;}
+.testimonial .name{font-family:'Poppins',sans-serif; font-weight:600; font-size:15px; color:var(--ink); margin-top:14px;}
+.testimonial .role{font-size:13px; color:var(--ink-soft); margin-top:2px;}
+
 .footer-card{display:flex; justify-content:space-between; align-items:center; max-width:920px; width:100%; gap:40px;}
 .footer-headline{font-family:'Poppins',sans-serif; font-size:clamp(24px,3vw,34px); font-weight:600; max-width:420px; line-height:1.25;}
 .footer-links{display:flex; flex-direction:column; gap:12px; align-items:center;}
@@ -508,6 +516,8 @@ h1 .highlight{color:var(--amber);}
   .about-content p{text-align:left;}
   .about-stats-row{flex-direction:row; flex-wrap:wrap; gap:16px; align-items:center; justify-content:center; width:100%;}
   .about-photo{width:160px; height:160px;}
+  .testimonials-strip{grid-template-columns:1fr; gap:14px;}
+  .testimonial{text-align:left;}
   .process-row{
     display:flex;
     align-items:stretch;
@@ -787,6 +797,7 @@ nav{position:fixed; top:0; left:0; right:0; z-index:300; display:flex; justify-c
     </div>
 
     <div class="about-reveal" id="about">
+      <div class="about-stack">
       <div class="about-card">
         <div class="about-photo"><img src="assets/alice-headshot.png" alt="Alice's headshot"></div>
         <div class="about-content">
@@ -799,6 +810,36 @@ nav{position:fixed; top:0; left:0; right:0; z-index:300; display:flex; justify-c
             <a href="resume/" class="btn outline"><span class="btn-label-full">Get resume</span><span class="btn-label-short">Resume</span></a>
           </div>
         </div>
+      </div>
+      <div class="testimonials-strip" aria-label="Client and mentor recommendations">
+        <figure class="testimonial">
+          <blockquote>
+            <p>"The quality of her results and responsiveness to deadlines is always outstanding."</p>
+          </blockquote>
+          <figcaption>
+            <div class="name">David Conroy</div>
+            <div class="role">Founder and CEO, Hush Tech</div>
+          </figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>
+            <p>"She didn't simply create beautiful interfaces, she approached every challenge with thoughtful product thinking."</p>
+          </blockquote>
+          <figcaption>
+            <div class="name">Michael Navarro</div>
+            <div class="role">TiriVelo</div>
+          </figcaption>
+        </figure>
+        <figure class="testimonial">
+          <blockquote>
+            <p>"The quality already sits above what you'd expect from a new graduate."</p>
+          </blockquote>
+          <figcaption>
+            <div class="name">Charlie Titherley</div>
+            <div class="role">my Designlab mentor</div>
+          </figcaption>
+        </figure>
+      </div>
       </div>
     </div>
 
